@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://panceisaev.github.io/sitemap.xml
