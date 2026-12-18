@@ -1,4 +1,4 @@
-# Panche Isaev — portfolio V2.2
+# Panche Isaev — portfolio V2.3
 
 This revision fixes potential mixed-version styling. Each HTML page contains its own complete CSS. Interactive pages also contain their own JavaScript. Old styles.css and script.js files in the GitHub repository are ignored.
 
@@ -10,3 +10,6 @@ This revision fixes potential mixed-version styling. Each HTML page contains its
 5. Check the homepage, navigation, case studies, feedback and résumé download.
 
 No new hosting or build step is required. Reviewer names and original private review files are excluded.
+
+## V2.3 portrait update
+The homepage displays the existing portrait in a smaller circular crop, using CSS zoom only. If V2.2 is already deployed, only index.html needs to be replaced. The image and other pages are unchanged.
